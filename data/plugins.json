@@ -350,6 +350,20 @@
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "fangyuan.rex",
+    "name": "Rex Host",
+    "scope": "pi-roam",
+    "category": "Sandboxes & Machines",
+    "description": "Adds existing Rex hosts to Pi Roam’s machine picker for remote files, terminals and agent tools without a separate SSH connection.",
+    "repo_url": "https://github.com/nicehiro/pi-roam-rex",
+    "demo_url": "https://raw.githubusercontent.com/nicehiro/pi-roam-rex/v0.1.0/assets/rex-host.gif",
+    "install_cmd": "pi-roam plugin install git:github.com/nicehiro/pi-roam-rex@v0.1.0",
+    "author_name": "Fangyuan Wang",
+    "author_github": "https://github.com/nicehiro",
+    "verified_source": "GitHub plugin.json manifest nicehiro/pi-roam-rex/plugin.json (tag v0.1.0); checked 2027-01-01",
+    "notes": "v0.1.0. Requires Pi Roam 1.12.0 and a configured Rex CLI alias on the Pi server. The remote host needs Linux x86-64, Python 3, a writable home directory that permits execution and Rex API revision 28+ for Unix socket forwarding. Commands run as the remote Rex account, not in a sandbox. License: MITNC-1.0."
+  },
+  {
     "id": "flydotio.sprites",
     "name": "Sprites",
     "scope": "pi-roam",

@@ -4,7 +4,7 @@ A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Eare
 
 Last verified: **2026-12-23** (UTC).
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (321 community Pi Roam plugins across 193 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (322 community Pi Roam plugins across 194 public repositories and packages)
 
 ## Contents
 
@@ -52,7 +52,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-321 verified community plugins across 193 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+322 verified community plugins across 194 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 ### Approvals, Secrets & Sign-in
 
@@ -78,7 +78,7 @@ _15 plugins_
 
 ### Sandboxes & Machines
 
-_12 plugins_
+_13 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -92,6 +92,7 @@ _12 plugins_
 | **[InstaBox Fleet](https://github.com/thelaggingway/pi-roam-plugins/tree/main/fleet-instabox)** `fleet.instabox`<br>v0 | Run Pi sessions on InstaBox VMs and see linked threads and leases. Requires an InstaBox account and SSH access. VM usage can incur charges. | [Yash Jain](https://github.com/thelaggingway) | `pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins` | [GitHub](https://github.com/thelaggingway/pi-roam-plugins/tree/main/fleet-instabox) |
 | **[OpenShell](https://github.com/maxdubrinsky/pi-extension-openshell/tree/main/roam)** `maxdubrinsky.openshell`<br>v0.3.0 | Gives agents tools for NVIDIA OpenShell sandboxes: create them, run commands, manage network egress and read logs through an OpenShell gateway. | [Max Dubrinsky](https://github.com/maxdubrinsky) | `pi-roam plugin install npm:pi-extension-openshell` | [GitHub](https://github.com/maxdubrinsky/pi-extension-openshell/tree/main/roam) |
 | **[Reverse Machines](https://github.com/refparo/reverse-machines)** `paro.reverse-machines`<br>v0.1.0 | Outbound reverse-connected machines over TCP/SSH. | [paro](https://github.com/refparo) | `pi-roam plugin install git:github.com/refparo/reverse-machines` | [GitHub](https://github.com/refparo/reverse-machines) |
+| **[Rex Host](https://github.com/nicehiro/pi-roam-rex)** `fangyuan.rex`<br>v0.1.0 | Adds existing Rex hosts to Pi Roam’s machine picker for remote files, terminals and agent tools without a separate SSH connection. Requires a Rex CLI alias and a Linux x86-64 host with Python 3 and Rex API 28+. | [Fangyuan Wang](https://github.com/nicehiro) | `pi-roam plugin install git:github.com/nicehiro/pi-roam-rex@v0.1.0` | [GitHub](https://github.com/nicehiro/pi-roam-rex) · [Demo](https://raw.githubusercontent.com/nicehiro/pi-roam-rex/v0.1.0/assets/rex-host.gif) |
 | **[Sprites](https://github.com/superfly/sprites-pi-roam)** `flydotio.sprites`<br>v0 | Sprites as machines: sessions work in a Sprite, a persistent Linux VM on Fly.io. | [fly.io](https://github.com/superfly) | `pi-roam plugin install git:github.com/superfly/sprites-pi-roam` | [GitHub](https://github.com/superfly/sprites-pi-roam) · [Demo](https://sprites.dev) |
 | **[Tuist sandboxes](https://github.com/tuist/tuist/tree/main/pi-sandbox/roam)** `tuist.sandboxes`<br>v0 | Linux and macOS sandboxes from Tuist as machines. The Macs come with Xcode and iOS simulators. | [Tuist](https://github.com/tuist) | `pi-roam plugin install npm:@tuist/pi-sandbox` | [GitHub](https://github.com/tuist/tuist/tree/main/pi-sandbox/roam) · [Demo](https://tuist.dev) |
 
